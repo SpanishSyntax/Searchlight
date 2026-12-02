@@ -13,7 +13,7 @@ Searchlight is a fast, keyboard-driven document exploration engine designed for 
 
 ---
 
-## Why "Searchlight"? (The Lore)
+## Why "Searchlight"?
 
 > **searchlight** (`/ˈsɜːtʃ.laɪt/`) — *noun:* A powerful, high-intensity projector that casts a narrow, penetrating beam across polar blizzards and fog banks to locate distant landmarks and lost waypoints.
 
